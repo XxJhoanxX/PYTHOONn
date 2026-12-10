@@ -64,6 +64,6 @@ Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICEN
 ## Autores
 
 - **Jhoan Solís** — [@XxJhoanxX](https://github.com/XxJhoanxX)
-- **[Nombre de tu pareja]** — [@usuario-github](https://github.com/usuario-github)
+- **Miguel Meneses** — [@usuario-github](https://github.com/usuario-github)
 
 *Proyecto desarrollado para la asignatura Software de Código Abierto — Ingeniería de Software (4.º Semestre), IUDC.*
