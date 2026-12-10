@@ -64,6 +64,6 @@ Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICEN
 ## Autores
 
 - **Jhoan Solís** — [@XxJhoanxX](https://github.com/XxJhoanxX)
-- **Miguel Meneses** — [@usuario-github](https://github.com/usuario-github)
+- **miguel meneses** — [@blackrose16](https://github.com/blackrose16)
 
 *Proyecto desarrollado para la asignatura Software de Código Abierto — Ingeniería de Software (4.º Semestre), IUDC.*
