@@ -6,7 +6,7 @@
 
 ## Captura en acción
 
-![Demostración del programa](prueba_codigo.png)
+![Demostración del programa](img/demo.png)
 
 ## Funcionalidades principales
 
