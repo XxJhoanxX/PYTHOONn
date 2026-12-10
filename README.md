@@ -1,4 +1,4 @@
-![Banner del Proyecto](img/banner.png)
+![Banner del Proyecto](img/banner.jpg)
 
 # Constructor de páginas web por bloques
 
