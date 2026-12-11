@@ -1,22 +1,5 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Constructor de páginas web por bloques (versión consola).
-
-El usuario elige bloques desde un menú (título, texto, imagen, botón, lista
-y color de fondo) y el programa genera una página HTML lista para abrir en el
-navegador. También guarda y carga proyectos en formato JSON.
-
-Requisitos: Python 3.8 o superior. Solo usa la librería estándar.
-Uso:        python src/app.py
-Licencia:   MIT (ver archivo LICENSE)
-
-Cómo agregar un bloque nuevo (ver docs/crear_bloque.md):
-  1. Escribir una función que reciba sus datos y devuelva un fragmento de HTML.
-  2. Registrarla en el diccionario BLOQUES.
-  3. Describir las preguntas que se le hacen al usuario en FORMULARIOS.
-"""
-
+# -*- coding: utf-8 -*-+
 import html
 import json
 import os
@@ -604,3 +587,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+    ## USAR LA IA COMO UNA HERRAMIENTA 
+    
